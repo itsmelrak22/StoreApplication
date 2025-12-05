@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: store
+
+name:
+  username: karl
+  isLogged: false
+
+stripe:
+  apiURL: https:://api.stripe.com
+  enabled: true
+  timeout: 1000
+  supported-currencies: USD,EUR,GBP
+
+payment-gateway: stripe
+
+mail:
+  host: https://myemailhost.com
+  port: 1000
